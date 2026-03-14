@@ -1,0 +1,211 @@
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { motion } from "framer-motion";
+
+export default function Portfolio() {
+  return (
+    <div className="min-h-screen bg-slate-100 text-slate-800">
+      {/* HERO */}
+      <section className="bg-slate-900 text-white py-20 px-6 text-center">
+        <motion.h1
+          initial={{ opacity: 0, y: -20 }}
+          animate={{ opacity: 1, y: 0 }}
+          className="text-4xl md:text-5xl font-bold mb-4"
+        >
+          Jenny Bitoon
+        </motion.h1>
+        <p className="text-lg md:text-xl mb-6">
+          Construction Estimation • Quantity Takeoff • Project Scheduling • CAD
+          Drafting
+        </p>
+        <p className="max-w-2xl mx-auto text-slate-300">
+          Helping construction teams organize project data, prepare accurate
+          estimates, develop schedules, and create professional technical
+          drawings using Excel, Google Sheets, AutoCAD, and SketchUp.
+        </p>
+
+        <div className="mt-8 flex justify-center gap-4">
+          <Button>View Projects</Button>
+          <Button variant="outline">Contact Me</Button>
+        </div>
+      </section>
+
+      {/* ABOUT */}
+      <section className="py-16 px-6 max-w-6xl mx-auto">
+        <h2 className="text-3xl font-bold mb-6">About Me</h2>
+        <p className="text-lg leading-relaxed">
+          I specialize in construction support services including quantity
+          takeoffs, cost estimation, project scheduling, and CAD drafting. My
+          work focuses on transforming construction drawings and project data
+          into organized systems that help engineers, contractors, and project
+          managers make informed decisions.
+        </p>
+      </section>
+
+      {/* SERVICES */}
+      <section className="py-16 px-6 max-w-6xl mx-auto">
+        <h2 className="text-3xl font-bold mb-10">Professional Services</h2>
+
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <Card className="rounded-2xl">
+            <CardContent className="p-6">
+              <h3 className="text-xl font-semibold mb-3">Data Entry</h3>
+              <ul className="text-sm space-y-2">
+                <li>Construction data entry</li>
+                <li>Material inventory systems</li>
+                <li>Excel dashboards</li>
+                <li>Google Sheets databases</li>
+              </ul>
+            </CardContent>
+          </Card>
+
+          <Card className="rounded-2xl">
+            <CardContent className="p-6">
+              <h3 className="text-xl font-semibold mb-3">
+                Construction Estimation
+              </h3>
+              <ul className="text-sm space-y-2">
+                <li>Quantity takeoffs</li>
+                <li>Bill of quantities</li>
+                <li>Material estimates</li>
+                <li>Cost breakdown sheets</li>
+              </ul>
+            </CardContent>
+          </Card>
+
+          <Card className="rounded-2xl">
+            <CardContent className="p-6">
+              <h3 className="text-xl font-semibold mb-3">Project Scheduling</h3>
+              <ul className="text-sm space-y-2">
+                <li>Construction timelines</li>
+                <li>Gantt charts</li>
+                <li>Milestone tracking</li>
+                <li>Progress monitoring</li>
+              </ul>
+            </CardContent>
+          </Card>
+
+          <Card className="rounded-2xl">
+            <CardContent className="p-6">
+              <h3 className="text-xl font-semibold mb-3">CAD & 3D Modeling</h3>
+              <ul className="text-sm space-y-2">
+                <li>AutoCAD 2D drafting</li>
+                <li>SketchUp 3D models</li>
+                <li>Floor plans</li>
+                <li>Layout drawings</li>
+              </ul>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
+      {/* PROJECTS */}
+      <section className="py-16 px-6 bg-white">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-3xl font-bold mb-10">Portfolio Projects</h2>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <Card className="rounded-2xl">
+              <CardContent className="p-6">
+                <h4 className="font-semibold text-lg mb-2">
+                  Construction Cost Estimate Template
+                </h4>
+                <p className="text-sm">
+                  Excel estimating template used for calculating material and
+                  labor costs for construction projects.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="rounded-2xl">
+              <CardContent className="p-6">
+                <h4 className="font-semibold text-lg mb-2">
+                  Quantity Takeoff Spreadsheet
+                </h4>
+                <p className="text-sm">
+                  Detailed material quantity calculations for concrete, steel,
+                  and construction components.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="rounded-2xl">
+              <CardContent className="p-6">
+                <h4 className="font-semibold text-lg mb-2">
+                  Construction Gantt Schedule
+                </h4>
+                <p className="text-sm">
+                  Excel-based project schedule used to track milestones and
+                  construction phases.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="rounded-2xl">
+              <CardContent className="p-6">
+                <h4 className="font-semibold text-lg mb-2">
+                  Material Inventory Database
+                </h4>
+                <p className="text-sm">
+                  Google Sheets tracking system for construction materials and
+                  suppliers.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="rounded-2xl">
+              <CardContent className="p-6">
+                <h4 className="font-semibold text-lg mb-2">AutoCAD Floor Plan</h4>
+                <p className="text-sm">
+                  Technical drafting sample demonstrating building layout and
+                  design accuracy.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="rounded-2xl">
+              <CardContent className="p-6">
+                <h4 className="font-semibold text-lg mb-2">SketchUp 3D Model</h4>
+                <p className="text-sm">
+                  Architectural 3D model used to visualize building design and
+                  structure.
+                </p>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* SKILLS */}
+      <section className="py-16 px-6 max-w-6xl mx-auto">
+        <h2 className="text-3xl font-bold mb-10">Software Skills</h2>
+
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+          {[
+            "Microsoft Excel",
+            "Google Sheets",
+            "AutoCAD",
+            "SketchUp",
+            "Quantity Takeoff",
+            "Cost Estimation",
+            "Project Scheduling",
+            "Construction Data Management",
+          ].map((skill) => (
+            <Card key={skill} className="rounded-2xl">
+              <CardContent className="p-6 text-center font-semibold">
+                {skill}
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+      </section>
+
+      {/* CONTACT */}
+      <section className="bg-slate-900 text-white py-16 px-6 text-center">
+        <h2 className="text-3xl font-bold mb-4">Contact</h2>
+        <p className="mb-4">Available for freelance and remote projects.</p>
+        <p className="text-slate-300">Email: your-email@example.com</p>
+      </section>
+    </div>
+  );
+}
